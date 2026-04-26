@@ -83,7 +83,8 @@ export default function Page() {
     let closed = false;
 
     function connect() {
-      const wsUrl = process.env.NEXT_PUBLIC_WS_URL ?? 'ws://localhost:8000/ws/live';
+      const baseWsUrl = process.env.NEXT_PUBLIC_WS_URL ?? 'ws://localhost:8000';
+      const wsUrl = baseWsUrl.endsWith('/ws/live') ? baseWsUrl : `${baseWsUrl}/ws/live`;
       ws = new WebSocket(wsUrl);
 
       ws.onmessage = event => {

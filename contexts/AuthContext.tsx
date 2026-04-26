@@ -18,7 +18,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const router = useRouter();
 
   useEffect(() => {
-    const storedToken = localStorage.getItem('scamshield_token');
+    const storedToken = localStorage.getItem('spamshield_token');
     if (storedToken) {
       setToken(storedToken);
     }
@@ -26,12 +26,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const login = (newToken: string) => {
-    localStorage.setItem('scamshield_token', newToken);
+    localStorage.setItem('spamshield_token', newToken);
     setToken(newToken);
   };
 
   const logout = () => {
-    localStorage.removeItem('scamshield_token');
+    localStorage.removeItem('spamshield_token');
     setToken(null);
     router.push('/login');
   };

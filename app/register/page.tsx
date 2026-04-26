@@ -70,7 +70,7 @@ export default function RegisterPage() {
       }}>
         <div style={{ textAlign: 'left', marginBottom: '30px' }}>
           <div style={{ fontSize: '20px', fontWeight: 'bold', marginBottom: '8px' }}>
-            [SCAMSHIELD_ENROLL]
+            [SPAMSHIELD_ENROLL]
           </div>
           <p style={{ fontSize: '12px', color: '#666', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
             Register for secure network clearance

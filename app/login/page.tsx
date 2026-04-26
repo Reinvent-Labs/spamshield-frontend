@@ -81,7 +81,7 @@ export default function LoginPage() {
       }}>
         <div style={{ textAlign: 'left', marginBottom: '30px' }}>
           <div style={{ fontSize: '20px', fontWeight: 'bold', marginBottom: '8px' }}>
-            [SCAMSHIELD_AUTH]
+            [SPAMSHIELD_AUTH]
           </div>
           <p style={{ fontSize: '12px', color: '#666', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
             Provide credentials for access

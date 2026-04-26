@@ -6,7 +6,7 @@ import { AuthProvider } from "@/contexts/AuthContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "ScamShield — Real-Time Scam Intelligence",
+  title: "SpamShield — Real-Time Scam Intelligence",
   description: "Global scam threat intelligence console",
 };
 
